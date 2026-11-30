@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blacktide Bounty — a pirate game</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; background: #04121f; height: 100%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+  #wrap { text-align: center; }
+  canvas {
+    display: block; width: min(1280px, 96vw); height: auto;
+    background: #0a2f4e; border: 2px solid #1d4a6b; border-radius: 6px;
+    box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6);
+  }
+  #hint { color: #7fa8c4; font-size: 13px; margin-top: 10px; }
+  #hint b { color: #cfe6f5; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game"></canvas>
+  <div id="hint"><b>W A S D / arrows</b> sail &amp; steer &nbsp;·&nbsp; <b>SPACE</b> fire cannons &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>M</b> mute &nbsp;·&nbsp; <b>R</b> restart</div>
+</div>
+<script src="src/config.js"></script>
+<script src="src/rng.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/world.js"></script>
+<script src="src/render.js"></script>
+<script src="src/shots.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
